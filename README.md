@@ -40,6 +40,6 @@ The router needs at least 16 MB of flash and 64 MB of memory. Models and process
 
 Open an [issue in velivpn/veli](https://github.com/velivpn/veli/issues) and say the router's model and firmware version. Please don't post your links and keys.
 
-The packages are on velivpn.com and are signed: the router checks the signature by itself. The source code is not published here.
+The packages are on velivpn.com and are signed: the router checks the signature by itself. The code is private for now. This repository is here for the download links and docs.
 
 [Terms](https://velivpn.com/terms/) · [Privacy](https://velivpn.com/privacy/)
