@@ -2,6 +2,8 @@
 
 # Veli on a router
 
+**English** · [Русский](README.ru.md) · [简体中文](README.zh.md) · [العربية](README.ar.md) · [فارسی](README.fa.md)
+
 Install Veli on the router once, and the TV, the console and everything else at home go through it. Free.
 
 [Docs](https://velivpn.com/docs/routers/) · [Website](https://velivpn.com/router/)
@@ -47,6 +49,10 @@ To find out your processor, run `cat /etc/openwrt_release` on the router and loo
 No server yet? [Veli for your computer](https://github.com/velivpn/veli) sets one up in about 15 minutes.
 
 ## Install from the app
+
+<p>
+<img src="images/en/install.webp" width="70%" alt="The app installs Veli on a router">
+</p>
 
 The easiest way. The computer has to be on the router's network.
 
@@ -102,7 +108,7 @@ There is no Veli page in the router's own interface: the settings are in the app
 
 ## MikroTik
 
-Veli runs in a container, and RouterOS stays as it is. It is installed by hand: the image, two scripts and three commands are in the [docs](https://velivpn.com/docs/routers/). You need RouterOS 7.21.2 or newer on ARM, ARM64 or x86. The hEX, hAP lite and hAP ac lite won't do.
+Veli runs in a container, and RouterOS stays as it is. It is installed by hand: the image, two scripts and three commands are in the [docs](https://velivpn.com/docs/routers/). You need RouterOS 7.21.2 or newer on ARM, ARM64 or x86. The hEX, hEX Refresh, hAP lite and hAP ac lite won't do.
 
 ## Who goes through Veli
 
